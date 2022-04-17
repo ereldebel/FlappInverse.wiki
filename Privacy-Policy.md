@@ -1,0 +1,1 @@
+This game does not store, collect or use players' data of any kind. The only data saved by this game is the local high score.
